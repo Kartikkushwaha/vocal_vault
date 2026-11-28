@@ -1,0 +1,10 @@
+{
+  "name": "Vocal Vault",
+  "short_name": "Vocal Vault",
+  "description": "Voice-first udhaar & restock ledger for kirana shops",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0f14",
+  "theme_color": "#0b0f14",
+  "icons": [{ "src": "/logo.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

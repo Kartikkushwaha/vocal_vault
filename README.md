@@ -26,7 +26,6 @@ vocal-vault/
 │   └── .env.example    ← backend URL + voice settings
 └── render.yaml         one-click backend deploy on Render
 ```
-
 ---
 
 ## 1. What you need to fill in (all placeholders)

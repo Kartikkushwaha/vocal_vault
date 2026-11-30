@@ -1,7 +1,7 @@
 # 🎙️ Vocal Vault — Bolo aur Likho
 
 A voice-first, hands-free **udhaar (credit) + restock ledger** for Indian kirana shopkeepers.
-You speak in Hinglish, it writes to **Neon PostgreSQL**, and it answers back in under 3 seconds.
+You speak in Hinglish, it writes to Neon PostgreSQL, and it answers back in under 3 seconds.
 
 > “Sharma ji ke 180 rupaye udhaar likh de, aur Amul butter aur Tata Namak khatam ho gaya.”
 > → “Done. Sharma ji ka 180 rupaye jud gaya, total 640 baaki. Amul Butter aur Tata Namak restock list mein add ho gaye.”
